@@ -1,0 +1,5 @@
+These functions are mostly to do with the HR Logistics system, this s system allows you to mount some statics and creates to vehicles in field, and is integrated in the garage to allow in garage static weapon mounting.
+
+- Init
+- Logistics
+- Utility
