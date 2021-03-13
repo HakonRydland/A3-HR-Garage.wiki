@@ -5,4 +5,4 @@ Folders:
 -----------
 - [Init](https://github.com/HakonRydland/A3-HR-Garage/wiki/Init)
 - [Logistics]()
-- [Utility]()
+- [Utility](https://github.com/HakonRydland/A3-HR-Garage/wiki/Utility)
