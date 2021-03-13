@@ -6,7 +6,7 @@ Files:
 ---
 
 ***
-**Defines.inc**<br/><br/>
+**[defines.inc](https://github.com/HakonRydland/A3-HR-Garage/wiki/Garage#files)**<br/><br/>
 includes the Defines.inc file from the folder above for ease of use in this folder.
 
 ***
