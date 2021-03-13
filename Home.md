@@ -15,7 +15,7 @@ This wiki is generally used as a functions table, mostly just the headers of the
     (_this#0) addAction [
         format [localize "STR_RB_GRG_addVehicle_Action", cfgDispName(typeOf (_this#0))]
         , "[_this#0, clientOwner, call RB_GRG_dLock, player] remoteExecCall ['RB_fnc_GRG_addVehicle',2]", nil, 1.5, false, true, ""
-        , "(vehicle player isEqualTo player) && {(isNil {RB_GRG_Placing}) || {!RB_GRG_Placing}}"
+        , "(vehicle player isEqualTo player) && {(isNil {RB_GRG_Placing}) || {!RB_GRG_Placing}}", 20
     ];
 }] call CBA_fnc_addClassEventHandler;
 ```
