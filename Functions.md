@@ -3,6 +3,6 @@ These functions are mostly to do with the HR Logistics system, this s system all
 -----------
 Folders:
 -----------
-- [Init]()
+- [Init](https://github.com/HakonRydland/A3-HR-Garage/wiki/Init)
 - [Logistics]()
 - [Utility]()
