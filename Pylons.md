@@ -4,7 +4,7 @@ This handles the internal manipulations of pylons in the garage
 Files:
 -----------
 ***
-**defines.inc**<br/><br/>
+**[defines.inc](https://github.com/HakonRydland/A3-HR-Garage/wiki/Garage#files)**<br/><br/>
 Just includes the file of the same name from the folder above it.
 
 ***
