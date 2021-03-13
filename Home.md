@@ -20,6 +20,22 @@ This wiki is generally used as a functions table, mostly just the headers of the
         , "(vehicle player isEqualTo player) && {(isNil {HR_GRG_Placing}) || {!HR_GRG_Placing}}", 20
     ];
 }] call CBA_fnc_addClassEventHandler;
-
 ```
-Put this in init.sqf in the root of the mission, and it will add a garaging action to all vehicles
+Put this in init.sqf in the root of the mission, and it will add a garaging action to all vehicles placed post init.
+
+---
+- Easy way to be able to garage vehicles placed pre init (in editor)
+```sqf
+[] spawn {sleep 1;
+    {
+        private _type = typeOf _x;
+        if( ( [_type] call HR_GRG_fnc_getCatIndex ) isEqualTo -1 ) then {continue};
+        _x addAction [
+            format [localize "STR_HR_GRG_addVehicle_Action", getText(configfile >> "CfgVehicles" >> _type >> "displayName")]
+            , "[_this#0, clientOwner, call HR_GRG_dLock, player] remoteExecCall ['HR_GRG_fnc_addVehicle',2]", nil, 1.5, false, true, ""
+            , "(vehicle player isEqualTo player) && (isNil {HR_GRG_Placing}) || {!HR_GRG_Placing}", 20
+        ];
+    } forEach vehicles;
+};
+```
+Put this in init.sqf in the root of the mission, and it will add a garaging action to all vehicles placed pre init.
