@@ -3,3 +3,4 @@ This wiki is generally used as a functions table, mostly just the headers of the
 ---------------------------------
 - [Functions](https://github.com/HakonRydland/A3-HR-Garage/wiki/Functions)
 - [Garage](https://github.com/HakonRydland/A3-HR-Garage/wiki/Garage)
+- [How to use](https://github.com/HakonRydland/A3-HR-Garage/blob/main/README.md)
