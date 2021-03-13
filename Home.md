@@ -11,12 +11,15 @@ This wiki is generally used as a functions table, mostly just the headers of the
 
 ```sqf
 ["allVehicles", "init", {
-    if( ( [typeOf (_this#0)] call HR_GRG_fnc_getCatIndex ) isEqualTo -1 ) exitWith {};
-    (_this#0) addAction [
-        format [localize "STR_HR_GRG_addVehicle_Action", cfgDispName(typeOf (_this#0))]
+    private _vehicle = param [0, objNull [objNull]];
+    private _type = typeOf _vehicle;
+    if( ( [_type] call HR_GRG_fnc_getCatIndex ) isEqualTo -1 ) exitWith {};
+    _vehicle addAction [
+        format [localize "STR_HR_GRG_addVehicle_Action", getText(configfile >> "CfgVehicles" >> _type >> "displayName")]
         , "[_this#0, clientOwner, call HR_GRG_dLock, player] remoteExecCall ['HR_GRG_fnc_addVehicle',2]", nil, 1.5, false, true, ""
         , "(vehicle player isEqualTo player) && {(isNil {HR_GRG_Placing}) || {!HR_GRG_Placing}}", 20
     ];
 }] call CBA_fnc_addClassEventHandler;
+
 ```
 Put this in init.sqf in the root of the mission, and it will add a garaging action to all vehicles
