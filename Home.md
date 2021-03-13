@@ -7,7 +7,7 @@ This wiki is generally used as a functions table, mostly just the headers of the
 
 ---
 # Convenient tricks
-- Easy way to be able to garage all vehicles with CBA enabled
+- Easy way to be able to garage all vehicles with CBA enabled (spawned post init)
 
 ```sqf
 ["allVehicles", "init", {
