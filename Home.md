@@ -11,11 +11,11 @@ This wiki is generally used as a functions table, mostly just the headers of the
 
 ```sqf
 ["allVehicles", "init", {
-    if( ( [typeOf (_this#0)] call RB_fnc_GRG_getCatIndex ) isEqualTo -1 ) exitWith {};
+    if( ( [typeOf (_this#0)] call HR_GRG_fnc_getCatIndex ) isEqualTo -1 ) exitWith {};
     (_this#0) addAction [
-        format [localize "STR_RB_GRG_addVehicle_Action", cfgDispName(typeOf (_this#0))]
-        , "[_this#0, clientOwner, call RB_GRG_dLock, player] remoteExecCall ['RB_fnc_GRG_addVehicle',2]", nil, 1.5, false, true, ""
-        , "(vehicle player isEqualTo player) && {(isNil {RB_GRG_Placing}) || {!RB_GRG_Placing}}", 20
+        format [localize "STR_HR_GRG_addVehicle_Action", cfgDispName(typeOf (_this#0))]
+        , "[_this#0, clientOwner, call HR_GRG_dLock, player] remoteExecCall ['HR_GRG_fnc_addVehicle',2]", nil, 1.5, false, true, ""
+        , "(vehicle player isEqualTo player) && {(isNil {HR_GRG_Placing}) || {!HR_GRG_Placing}}", 20
     ];
 }] call CBA_fnc_addClassEventHandler;
 ```
