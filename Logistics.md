@@ -3,7 +3,7 @@
 ---
 Folders:
 ---
-- [functions]()
+- [functions](https://github.com/HakonRydland/A3-HR-Garage/wiki/Logistics%5CFunctions)
 
 Files:
 ---
