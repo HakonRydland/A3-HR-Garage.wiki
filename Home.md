@@ -11,7 +11,7 @@ This wiki is generally used as a functions table, mostly just the headers of the
 
 ```sqf
 ["allVehicles", "init", {
-    private _vehicle = param [0, objNull [objNull]];
+    private _vehicle = param [0, objNull, [objNull]];
     private _type = typeOf _vehicle;
     if( ( [_type] call HR_GRG_fnc_getCatIndex ) isEqualTo -1 ) exitWith {};
     _vehicle addAction [
