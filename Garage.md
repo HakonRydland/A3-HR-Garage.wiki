@@ -3,7 +3,7 @@ This is the entire garage system, some core functions are dependant on the logis
 -----------
 Folders:
 -----------
-- [Core]()
+- [Core](https://github.com/HakonRydland/A3-HR-Garage/wiki/Core)
 - [Extras](https://github.com/HakonRydland/A3-HR-Garage/wiki/Extras)
 - [Pylons](https://github.com/HakonRydland/A3-HR-Garage/wiki/Pylons)
 - [StatePreservation](https://github.com/HakonRydland/A3-HR-Garage/wiki/StatePreservation)
