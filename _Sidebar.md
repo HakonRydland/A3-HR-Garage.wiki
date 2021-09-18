@@ -1,4 +1,5 @@
 * [Home](https://github.com/HakonRydland/A3-HR-Garage/wiki)
+  * [Configuration](https://github.com/HakonRydland/A3-HR-Garage/wiki/HR-Garage-configuration)
   * [Functions](https://github.com/HakonRydland/A3-HR-Garage/wiki/Functions)
     * [Init](https://github.com/HakonRydland/A3-HR-Garage/wiki/Init)
     * [Logistics](https://github.com/HakonRydland/A3-HR-Garage/wiki/Logistics)
